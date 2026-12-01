@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : barrel_shifter
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:18:46 2026
+****************************************
+
+Number of ports:                           24
+Number of nets:                           106
+Number of cells:                           90
+Number of combinational cells:             90
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         17
+Number of references:                      21
+
+Combinational area:                     27.62
+Buf/Inv area:                            3.02
+Noncombinational area:                   0.00
+Macro/Black Box area:                    0.00
+
+Total cell area:                        27.62
+1

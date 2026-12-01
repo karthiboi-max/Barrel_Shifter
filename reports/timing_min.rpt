@@ -1,0 +1,43 @@
+Warning: Scenario WORST is not configured for hold analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by design
+Design : barrel_shifter
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:18:46 2026
+****************************************
+
+  Startpoint: shift_amt[0] (input port clocked by virtual_clk)
+  Endpoint: data_out[7] (output port clocked by virtual_clk)
+  Mode: BEST
+  Corner: BEST
+  Scenario: BEST
+  Path Group: **in2out_default**
+  Path Type: min
+
+  Point                                            Incr       Path  
+  --------------------------------------------------------------------------
+  clock virtual_clk (rise edge)                    0.000      0.000
+  clock network delay (ideal)                      0.000      0.000
+  input external delay                             2.000      2.000 f
+  shift_amt[0] (in)                                0.000      2.000 f
+  ctmi_274/X (SAEDLVT14_AO21_1)                    0.107      2.107 f
+  data_out[7] (out)                                0.001      2.107 f
+  data arrival time                                           2.107
+
+  clock virtual_clk (rise edge)                    0.000      0.000
+  clock network delay (ideal)                      0.000      0.000
+  clock uncertainty                                0.200      0.200
+  output external delay                           -2.000     -1.800
+  data required time                                         -1.800
+  --------------------------------------------------------------------------
+  data required time                                         -1.800
+  data arrival time                                          -2.107
+  --------------------------------------------------------------------------
+  slack (MET)                                                 3.907
+
+
+1

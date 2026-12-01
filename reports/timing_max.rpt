@@ -1,0 +1,51 @@
+Warning: Scenario BEST is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : barrel_shifter
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:18:46 2026
+****************************************
+
+  Startpoint: shift_amt[0] (input port clocked by virtual_clk)
+  Endpoint: data_out[0] (output port clocked by virtual_clk)
+  Mode: WORST
+  Corner: WORST
+  Scenario: WORST
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr       Path  
+  --------------------------------------------------------------------------
+  clock virtual_clk (rise edge)                    0.000      0.000
+  clock network delay (ideal)                      0.000      0.000
+  input external delay                             2.000      2.000 f
+  shift_amt[0] (in)                                0.000      2.000 f
+  phfnr_buf_91/X (SAEDLVT14_INV_S_0P5)             0.066      2.066 r
+  ctmi_248/X (SAEDLVT14_OAI22_0P5)                 0.041      2.107 f
+  ctmi_247/X (SAEDLVT14_ND2_ECO_1)                 0.014      2.121 r
+  ctmi_246/X (SAEDLVT14_OAI22_0P5)                 0.026      2.147 f
+  phfnr_buf_95/X (SAEDLVT14_INV_0P5)               0.022      2.169 r
+  ctmi_318/X (SAEDLVT14_OAI22_0P5)                 0.016      2.185 f
+  ctmi_317/X (SAEDLVT14_AOI21_0P75)                0.011      2.196 r
+  ctmi_61/X (SAEDLVT14_OA2BB2_V1_0P5)              0.018      2.214 r
+  ctmTdsLR_1_99/X (SAEDLVT14_OAI21_0P75)           0.214      2.428 f
+  data_out[0] (out)                                0.002      2.430 f
+  data arrival time                                           2.430
+
+  clock virtual_clk (rise edge)                   10.000     10.000
+  clock network delay (ideal)                      0.000     10.000
+  clock uncertainty                               -0.200      9.800
+  output external delay                           -2.000      7.800
+  data required time                                          7.800
+  --------------------------------------------------------------------------
+  data required time                                          7.800
+  data arrival time                                          -2.430
+  --------------------------------------------------------------------------
+  slack (MET)                                                 5.370
+
+
+1

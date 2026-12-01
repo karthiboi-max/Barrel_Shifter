@@ -1,0 +1,51 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : barrel_shifter
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:18:47 2026
+****************************************
+Information: Activity for scenario WORST was cached, no propagation required. (POW-005)
+Mode: WORST
+Corner: WORST
+Scenario: WORST
+Voltage: 0.71
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+
+  Cell Internal Power    = 3.73e+05 pW ( 11.5%)
+  Net Switching Power    = 2.88e+06 pW ( 88.5%)
+Total Dynamic Power      = 3.25e+06 pW (100.0%)
+
+Cell Leakage Power       = 3.31e+06 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               3.61e-10               3.61e-10    (  0.0%)         
+clock_network             0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+register                  0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             3.73e+05               2.88e+06               3.31e+06               6.56e+06    (100.0%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     3.73e+05 pW            2.88e+06 pW            3.31e+06 pW            6.56e+06 pW
+1
